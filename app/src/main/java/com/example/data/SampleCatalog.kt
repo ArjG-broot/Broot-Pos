@@ -1,0 +1,201 @@
+package com.example.data
+
+import com.example.R
+import com.example.model.IllustrationKind
+import com.example.model.Product
+import com.example.model.ProductArt
+import com.example.model.ProductCategory
+
+object SampleCatalog {
+    val products: List<Product> = listOf(
+        // Grocery
+        Product(
+            id = "g1",
+            name = "Organic Basmati Rice",
+            unitLabel = "1 kg pouch",
+            price = 185.0,
+            category = ProductCategory.GROCERY,
+            stock = 34,
+            sku = "GR-101",
+            art = ProductArt.PhotoRes(R.drawable.prod_basmati_rice),
+        ),
+        Product(
+            id = "g2",
+            name = "Extra Virgin Olive Oil",
+            unitLabel = "500 ml bottle",
+            price = 520.0,
+            category = ProductCategory.GROCERY,
+            stock = 14,
+            sku = "GR-102",
+            art = ProductArt.PhotoRes(R.drawable.prod_olive_oil),
+        ),
+        Product(
+            id = "g3",
+            name = "Artisan Linguine Pasta",
+            unitLabel = "500 g box",
+            price = 145.0,
+            category = ProductCategory.GROCERY,
+            stock = 26,
+            sku = "GR-103",
+            art = ProductArt.PhotoRes(R.drawable.prod_linguine_pasta),
+        ),
+        Product(
+            id = "g4",
+            name = "Raw Forest Honey",
+            unitLabel = "350 g jar",
+            price = 290.0,
+            category = ProductCategory.GROCERY,
+            stock = 9,
+            sku = "GR-104",
+            art = ProductArt.VectorPack(IllustrationKind.HONEY_JAR),
+        ),
+        Product(
+            id = "g5",
+            name = "Whole Wheat Loaf",
+            unitLabel = "400 g pack",
+            price = 55.0,
+            category = ProductCategory.GROCERY,
+            stock = 18,
+            sku = "GR-105",
+            art = ProductArt.VectorPack(IllustrationKind.WHEAT_BREAD),
+        ),
+
+        // Drinks
+        Product(
+            id = "d1",
+            name = "Fresh Orange Juice",
+            unitLabel = "250 ml bottle",
+            price = 65.0,
+            category = ProductCategory.DRINKS,
+            stock = 42,
+            sku = "DR-201",
+            art = ProductArt.PhotoRes(R.drawable.prod_orange_juice),
+        ),
+        Product(
+            id = "d2",
+            name = "Sparkling Spring Water",
+            unitLabel = "330 ml bottle",
+            price = 45.0,
+            category = ProductCategory.DRINKS,
+            stock = 58,
+            sku = "DR-202",
+            art = ProductArt.PhotoRes(R.drawable.prod_sparkling_water),
+        ),
+        Product(
+            id = "d3",
+            name = "Organic Green Tea",
+            unitLabel = "330 ml chilled",
+            price = 75.0,
+            category = ProductCategory.DRINKS,
+            stock = 23,
+            sku = "DR-203",
+            art = ProductArt.PhotoRes(R.drawable.prod_green_tea),
+        ),
+
+        // Snacks
+        Product(
+            id = "s1",
+            name = "Kettle Cooked Chips",
+            unitLabel = "258 g bag",
+            price = 90.0,
+            category = ProductCategory.SNACKS,
+            stock = 31,
+            sku = "SN-301",
+            art = ProductArt.PhotoRes(R.drawable.prod_kettle_chips),
+        ),
+        Product(
+            id = "s2",
+            name = "Roasted Salted Almonds",
+            unitLabel = "200 g pack",
+            price = 240.0,
+            category = ProductCategory.SNACKS,
+            stock = 12,
+            sku = "SN-302",
+            art = ProductArt.PhotoRes(R.drawable.prod_roasted_almonds),
+        ),
+        Product(
+            id = "s3",
+            name = "72% Dark Chocolate",
+            unitLabel = "100 g bar",
+            price = 160.0,
+            category = ProductCategory.SNACKS,
+            stock = 6,
+            sku = "SN-303",
+            art = ProductArt.PhotoRes(R.drawable.prod_dark_chocolate),
+        ),
+
+        // Dairy
+        Product(
+            id = "y1",
+            name = "Fresh Whole Milk",
+            unitLabel = "750 ml bottle",
+            price = 62.0,
+            category = ProductCategory.DAIRY,
+            stock = 28,
+            sku = "DY-401",
+            art = ProductArt.PhotoRes(R.drawable.prod_whole_milk),
+        ),
+        Product(
+            id = "y2",
+            name = "Authentic Greek Yogurt",
+            unitLabel = "500 g tub",
+            price = 135.0,
+            category = ProductCategory.DAIRY,
+            stock = 16,
+            sku = "DY-402",
+            art = ProductArt.PhotoRes(R.drawable.prod_greek_yogurt),
+        ),
+        Product(
+            id = "y3",
+            name = "Aged Cheddar Cheese",
+            unitLabel = "250 g wedge",
+            price = 275.0,
+            category = ProductCategory.DAIRY,
+            stock = 7,
+            sku = "DY-403",
+            art = ProductArt.PhotoRes(R.drawable.prod_cheddar_cheese),
+        ),
+        Product(
+            id = "y4",
+            name = "Farm Free-Range Eggs",
+            unitLabel = "6 pcs carton",
+            price = 78.0,
+            category = ProductCategory.DAIRY,
+            stock = 21,
+            sku = "DY-404",
+            art = ProductArt.VectorPack(IllustrationKind.EGGS_CARTON),
+        ),
+
+        // Personal Care
+        Product(
+            id = "p1",
+            name = "Botanical Hand Wash",
+            unitLabel = "250 ml pump",
+            price = 125.0,
+            category = ProductCategory.PERSONAL_CARE,
+            stock = 19,
+            sku = "PC-501",
+            art = ProductArt.VectorPack(IllustrationKind.HAND_WASH),
+        ),
+        Product(
+            id = "p2",
+            name = "Mint Herbal Toothpaste",
+            unitLabel = "150 g tube",
+            price = 88.0,
+            category = ProductCategory.PERSONAL_CARE,
+            stock = 40,
+            sku = "PC-502",
+            art = ProductArt.VectorPack(IllustrationKind.TOOTHPASTE),
+        ),
+        Product(
+            id = "p3",
+            name = "Aloe Vera Shampoo",
+            unitLabel = "340 ml bottle",
+            price = 210.0,
+            category = ProductCategory.PERSONAL_CARE,
+            stock = 11,
+            sku = "PC-503",
+            art = ProductArt.VectorPack(IllustrationKind.SHAMPOO),
+        ),
+    )
+}

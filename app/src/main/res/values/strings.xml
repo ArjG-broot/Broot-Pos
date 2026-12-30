@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">FreshMart POS</string>
+    <string name="store_name">FreshMart</string>
+    <string name="store_subtitle">Supermarket &amp; Express</string>
+    <string name="store_address">42 Market Square, Indiranagar, Bengaluru</string>
+    <string name="store_gstin">GSTIN: 29AABCF4921M1Z5</string>
+    <string name="store_phone">+91 80 4123 8890</string>
+    <string name="search_products_placeholder">Search products by name…</string>
+    <string name="current_order">Current Order</string>
+    <string name="empty_cart_title">Basket is empty</string>
+    <string name="empty_cart_subtitle">Tap any product tile on the left to start billing.</string>
+    <string name="clear_cart">Clear</string>
+    <string name="subtotal">Subtotal</string>
+    <string name="discount">Discount</string>
+    <string name="gst_tax">GST</string>
+    <string name="total_payable">Total Payable</string>
+    <string name="checkout_cta">Checkout</string>
+    <string name="view_cart">View Cart</string>
+    <string name="payment_cash">Cash</string>
+    <string name="payment_upi">UPI</string>
+    <string name="payment_card">Card</string>
+    <string name="amount_received">Amount Received</string>
+    <string name="change_due">Change Due</string>
+    <string name="confirm_payment">Confirm Payment</string>
+    <string name="print_receipt">Print Receipt</string>
+    <string name="new_order">New Order</string>
+    <string name="settings">Settings</string>
+    <string name="done">Done</string>
+</resources>
